@@ -71,8 +71,6 @@ Hieronder staan de volledige, correcte bestanden na alle troubleshooting-stappen
 
 #### `docker-compose.yml`
 ```yaml
-version: '3.8'
-
 services:
   # Applicatie Container (PHP-FPM)
   app:
